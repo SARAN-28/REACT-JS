@@ -1,0 +1,89 @@
+<!-- // const Counter = () => {
+//     let a = 0
+//     function increment() {
+//         document.getElementById("value").textContent = a++
+//     }
+//     function decrement() {
+//         if (a >= 0)
+//             document.getElementById("value").textContent = a--
+//     }
+//     return (
+//         <>
+//             <div id="value">0</div>
+//             <button onClick={() => increment()}>increment</button>
+//             <button onClick={() => decrement()}>decrement</button>
+//         </>
+//     )
+// } -->
+
+
+
+<!-- // import { useState } from "react"
+// const Counter = () => {
+
+//     const [count, setCount] = useState(0)
+//     function increment() {
+//         setCount(count + 1)
+//     }
+//     function decrement() {
+//         setCount(count - 1)
+//     }
+
+//     return (
+//         <>
+//             <p>{count}</p>
+//             <button onClick={increment}>Increment</button>
+//             <button onClick={decrement}>Decrement</button>
+//         </>
+//     )
+// } -->
+
+
+<!-- 
+// import { useState } from "react"
+// const Counter = () => {
+//     const [count, setCount] = useState(0)
+//     return (
+//         <>
+//             <p>{count}</p>
+//             <button onClick={(() => setCount(count + 1))}>Increment</button>
+//             <button onClick={(() => setCount(count - 1))}>Decrement</button>
+//         </>
+//     )
+// } -->
+
+
+<!-- import { useState } from "react"
+const Counter = () => {
+const [count, setCount] = useState(0)
+function increment() {
+setCount(p => p + 1)
+         setCount(p => p + 1)
+         setCount(p => p + 1)
+         setCount(p => p + 1)
+setCount(count+1)
+setCount(count+1)
+setCount(count+1)
+setCount(count+1)
+}
+function decrement() {
+ setCount(p => p - 1)
+         setCount(p => p - 1)
+         setCount(p => p - 1)
+         setCount(p => p - 1)
+setCount(count-1)
+setCount(count-1)
+setCount(count-1)
+setCount(count-1)
+}
+return (
+<>
+    <p>{count}</p>
+    <button onClick={increment}>Increment</button>
+    <button onClick={decrement}>Decrement</button>
+
+</>
+)
+} -->
+
+<!-- export default Counter -->
